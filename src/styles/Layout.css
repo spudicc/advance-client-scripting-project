@@ -1,0 +1,53 @@
+.app-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+  background-color: #f5f0e6;
+}
+
+.page-header {
+  margin-bottom: 2rem;
+}
+
+.page-header h1 {
+  font-weight: 700;
+  color: #4a4035;
+  margin-bottom: 0.5rem;
+}
+
+.page-header p {
+  color: #7a6f60;
+  margin-bottom: 0;
+}
+
+.card {
+  border: 1px solid #d4c9b5;
+  border-radius: 4px;
+  background-color: #fffdf7;
+}
+
+.card-header {
+  background-color: #f5f0e6;
+  border-bottom: 1px solid #d4c9b5;
+  padding: 1rem 1.5rem;
+  font-weight: 600;
+}
+
+.card-body {
+  padding: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .main-content .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .page-header h1 {
+    font-size: 1.75rem;
+  }
+}
